@@ -1,6 +1,6 @@
 ### [개발 환경 세팅 가이드]()
 ### [우리가 yarn Berry를 쓰기로한 이유]()
 ### [Yarn Pakage는 어떻게 설치가 되는건가?]() 
-### pYarn Berry 설치 방법 비교]()
+### [Yarn Berry 설치 방법 비교]()
 ### [GitHub Action]()
 ### [NPM vs YARN]()
