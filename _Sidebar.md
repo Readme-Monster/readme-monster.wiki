@@ -24,10 +24,10 @@
 - [🔥 UI 회의](https://github.com/Readme-Monster/readme-monster/wiki/3%EF%B8%8F%E2%83%A3-%F0%9F%94%A5-UI-%ED%9A%8C%EC%9D%98)
 
 ### [4️⃣ 4주차 스프린트](https://github.com/Readme-Monster/readme-monster/wiki/4%EF%B8%8F%E2%83%A3-4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
-- [💬 주간 회의]()
-- [🫡 데일리스크럼]()
-- [💡 멘토링]()
-- [🔥 UI 회의]()
+- 💬 주간 회의
+- 🫡 데일리스크럼
+- 💡 멘토링
+- 🔥 UI 회의
 
 
 ### 🌟 Issue
@@ -37,7 +37,7 @@
 - [⚙️ CI/CD 구축](https://github.com/Readme-Monster/readme-monster/wiki/%EC%9A%B0%EB%A6%AC%EA%B0%80-yarn-Berry%EB%A5%BC-%EC%93%B0%EA%B8%B0%EB%A1%9C%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 
 ### 🎸ETC
-- [🔍 관련 자료 리서치]()
+- 🔍 관련 자료 리서치
 - [🛠️ 기술스택 후보 및 의사 결정](https://github.com/Readme-Monster/readme-monster/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%ED%9B%84%EB%B3%B4-%EB%B0%8F-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
 - [📒 요구사항 명세서](https://github.com/Readme-Monster/readme-monster/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [⭐️ 우리의 차별점]()
+- ⭐️ 우리의 차별점
