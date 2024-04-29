@@ -38,6 +38,6 @@
 
 ### 🎸ETC
 - [🔍 관련 자료 리서치]()
-- [🛠️ 기술스택 후보 및 의사 결정]()
+- [🛠️ 기술스택 후보 및 의사 결정](https://github.com/Readme-Monster/readme-monster/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%ED%9B%84%EB%B3%B4-%EB%B0%8F-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95)
 - [📒 요구사항 명세서](https://github.com/Readme-Monster/readme-monster/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [⭐️ 우리의 차별점]()
