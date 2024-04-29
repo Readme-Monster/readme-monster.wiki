@@ -32,7 +32,7 @@
 
 ### 🌟 Issue
 - [❔사전조사](https://github.com/Readme-Monster/readme-monster/wiki/%EC%82%AC%EC%A0%84%EC%A1%B0%EC%82%AC)
-- [🖼️ UI 설계]()
+- [🖼️ UI 설계](https://github.com/Readme-Monster/readme-monster/wiki/UI-%EC%84%A4%EA%B3%84)
 - [🎢 기능 설계]()
 - [⚙️ CI/CD 구축](https://github.com/Readme-Monster/readme-monster/wiki/%EC%9A%B0%EB%A6%AC%EA%B0%80-yarn-Berry%EB%A5%BC-%EC%93%B0%EA%B8%B0%EB%A1%9C%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 
