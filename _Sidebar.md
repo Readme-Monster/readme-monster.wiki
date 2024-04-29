@@ -1,6 +1,12 @@
 ### RM 규칙
 
-- [PR 컨벤션](#)
-- [Commit 컨벤션](#)
-- [Branch 전략](#)
-- [집중 코딩시간](#)
+- [PR 컨벤션](https://github.com/Readme-Monster/readme-monster/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Commit 컨벤션](https://github.com/Readme-Monster/readme-monster/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Branch 전략](https://github.com/Readme-Monster/readme-monster/wiki/Branch-%EC%A0%84%EB%9E%B5)
+- [집중 코딩시간](https://github.com/Readme-Monster/readme-monster/wiki/%EC%A7%91%EC%A4%91-%EC%BD%94%EB%94%A9%EC%8B%9C%EA%B0%84)
+
+### [1주차 스프린트](https://github.com/Readme-Monster/readme-monster/wiki/1%EF%B8%8F%E2%83%A3-1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+- [💬 주간 회의](https://github.com/Readme-Monster/readme-monster/wiki/1%EF%B8%8F%E2%83%A3-%F0%9F%92%AC-%EC%A3%BC%EA%B0%84%ED%9A%8C%EC%9D%98)
+- [🫡 데일리스크럼](https://github.com/Readme-Monster/readme-monster/wiki/1%EF%B8%8F%E2%83%A3-%F0%9F%AB%A1--%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [💡 멘토링](https://github.com/Readme-Monster/readme-monster/wiki/1%EF%B8%8F%E2%83%A3-%F0%9F%92%A1-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [🔥 기획 회의](https://github.com/Readme-Monster/readme-monster/wiki/1%EF%B8%8F%E2%83%A3-%F0%9F%94%A5-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
