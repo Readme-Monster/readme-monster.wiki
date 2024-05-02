@@ -26,7 +26,7 @@
 ### [4️⃣ 4주차 스프린트](https://github.com/Readme-Monster/readme-monster/wiki/4%EF%B8%8F%E2%83%A3-4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 - [💬 주간 회의](https://github.com/Readme-Monster/readme-monster/wiki/4%EF%B8%8F%E2%83%A3-%F0%9F%92%AC-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98)
 - [🫡 데일리스크럼](https://github.com/Readme-Monster/readme-monster/wiki/4%EF%B8%8F%E2%83%A3-%F0%9F%AB%A1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- 💡 멘토링
+- [💡 멘토링](https://github.com/Readme-Monster/readme-monster/wiki/4%EF%B8%8F%E2%83%A3-%F0%9F%92%A1-%EB%A9%98%ED%86%A0%EB%A7%81)
 - 🔥 UI 회의
 
 
