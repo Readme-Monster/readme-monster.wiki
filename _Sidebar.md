@@ -29,6 +29,10 @@
 - [💡 멘토링](https://github.com/Readme-Monster/readme-monster/wiki/4%EF%B8%8F%E2%83%A3-%F0%9F%92%A1-%EB%A9%98%ED%86%A0%EB%A7%81)
 - 🔥 UI 회의
 
+### [4️⃣ 5주차 스프린트]()
+- [💬 주간 회의]()
+- [🫡 데일리스크럼]()
+- [💡 멘토링]()
 
 ### 🌟 Issue
 - [사전조사](https://github.com/Readme-Monster/readme-monster/wiki/%EC%82%AC%EC%A0%84%EC%A1%B0%EC%82%AC)
