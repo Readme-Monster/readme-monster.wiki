@@ -36,7 +36,7 @@
 
 ### [6️⃣ 6주차 스프린트](https://github.com/Readme-Monster/readme-monster/wiki/6%EF%B8%8F%E2%83%A3-6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 - [💬 주간 회의]()
-- [🫡 데일리스크럼](https://github.com/Readme-Monster/readme-monster/wiki/5%EF%B8%8F%E2%83%A3-%F0%9F%AB%A1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [🫡 데일리스크럼](https://github.com/Readme-Monster/readme-monster/wiki/6%EF%B8%8F%E2%83%A3-%F0%9F%AB%A1-6%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [💡 멘토링](#)
 
 ### 🌟 Issue
